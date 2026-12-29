@@ -67,7 +67,7 @@
 | Tool | Ecosystem | Highlights |
 |---|---|---|
 | **QA Evidence Packager** | [Chrome](https://chromewebstore.google.com/detail/qa-evidence-packager-%E2%80%94-lo/dnkeinkjaghejhlgmplibedhahgenknp) · [Edge](https://microsoftedge.microsoft.com/addons/detail/gcknphehgiifllighociemacnmgfdalm) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/qa-evidence-packager/) | 100% local bug/audit evidence bundles with default-ON secret/PII redaction |
-| **Shadow-AI Prompt DLP Guard** | [Edge](https://microsoftedge.microsoft.com/addons/detail/gdhhliilhfjmoebgnpahahfigmoppbjc) *(Chrome & Firefox under review)* | 100% local browser prompt DLP firewall masking API keys, JWTs, IBANs & PII |
+| **Shadow-AI Prompt DLP Guard** | [Chrome](https://chromewebstore.google.com/detail/middpbfjimahopjhjapodgghihikilkf) · [Edge](https://microsoftedge.microsoft.com/addons/detail/gdhhliilhfjmoebgnpahahfigmoppbjc) *(Chrome & Firefox under review)* | 100% local browser prompt DLP firewall masking API keys, JWTs, IBANs & PII |
 | **Confluence CQL Validator & Connect EOL CLI** | [Web](https://datadock-labs.github.io/search-tables/cql-validator.html) · [MIT CLI](https://github.com/datadock-labs/confluence-cql-connect-audit) | Offline Confluence CQL syntax linter, builder & 31 Jan 2027 Connect EOL audit |
 | **Table Totals & CSV Export** | [Google Workspace](https://workspace.google.com/marketplace/app/table_totals_csv_export/374395998091) | Deterministic Google Docs table sum, average & RFC 4180 CSV export |
 | **Tidy Screenshot** | [Chrome, Edge & Firefox](https://datadock-labs.github.io/tidy-screenshot/) | Privacy-first screenshot extension in 18 languages |
